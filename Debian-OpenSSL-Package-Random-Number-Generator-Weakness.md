@@ -43,6 +43,8 @@ applicable law.
 To access official Ubuntu documentation, please visit:
 http://help.ubuntu.com/
 
+root@metasploitable:~# 
+
 // rootでのログイン成功
 
 ```
