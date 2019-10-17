@@ -2,7 +2,7 @@
 
 対象ポート：22
 
-[http://whitelily6u6.hateblo.jp/entry/2017/12/30/235718](http://whitelily6u6.hateblo.jp/entry/2017/12/30/235718)
+[http://whitelily6u6.hateblo.jp/entry/2017/12/30/235718](http://whitelily6u6.hateblo.jp/entry/2017/12/30/235718)  
 上記を参考に攻撃
 
 ## Kali Linux
