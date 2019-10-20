@@ -30,7 +30,7 @@ I love shells --egypt
 
 msf5 > 
 
-// searchコマンドで今回の攻撃対象、ポート23（telnet）を検索
+// searchコマンドで今回の攻撃対象、ポート23（telnet）に使用できるexploitを検索
 msf5 > search telnetd
 
 Matching Modules
