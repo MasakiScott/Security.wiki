@@ -5,6 +5,7 @@
 
 ## Kali Linux
 
+```
 // Metasploit Framework起動
 root@kali:~# msfconsole
 
@@ -47,3 +48,6 @@ Matching Modules
    7  exploit/solaris/telnet/fuser                        2007-02-12       excellent  No     Sun Solaris Telnet Remote Authentication Bypass Vulnerability
    8  exploit/solaris/telnet/ttyprompt                    2002-01-18       excellent  No     Solaris in.telnetd TTYPROMPT Buffer Overflow
    9  payload/cmd/unix/bind_busybox_telnetd                                normal     No     Unix Command Shell, Bind TCP (via BusyBox telnetd)
+
+
+```
