@@ -23,9 +23,9 @@ root@kali:~# telnet [対象IP]
 metasploitable login: msfadmin
 Password: 
 ```
-接続ができたらパケットキャプチャを停止
+接続ができたらパケットキャプチャを停止  
 wiresharkのパケット履歴より、ProtocoがTELNETとなっているものに対し、  
 [右クリック] -> [追跡] -> [TCPストリーム]
 
-別ウィンドウが立ち上がり、追跡結果が表示される
+別ウィンドウが立ち上がり、追跡結果が表示される  
 通信時のパケットが確認でき、接続に用いたID・PASSWORDを確認することが可能
