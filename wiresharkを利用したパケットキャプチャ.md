@@ -1,8 +1,8 @@
 
-対象ポート：2３
+対象ポート：23
 
 [http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717](http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717)  
-上記を参考に攻撃
+上記参考
 
 ## Kali Linux
 
