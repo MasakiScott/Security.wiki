@@ -21,7 +21,7 @@ metasploitable login: msfadmin
 Password: 
 ```
 接続ができたらパケットキャプチャを停止
-wiresharkのパケット履歴より、ProtocoがTELNETとなっているものに対し、
+wiresharkのパケット履歴より、ProtocoがTELNETとなっているものに対し、  
 [右クリック] -> [追跡] -> [TCPストリーム]
 
 別ウィンドウが立ち上がり、追跡結果が表示される
