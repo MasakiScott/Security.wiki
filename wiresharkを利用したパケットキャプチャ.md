@@ -1,7 +1,7 @@
 
 対象ポート：23
 
-[http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717](http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717)  
+[Metasploitable2落城計画〜その1〜](http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717)  
 上記参考
 
 [Wiresharkを使った通信監視（前編）――基本的な使い方とパケット解析](https://knowledge.sakura.ad.jp/6286/)  
