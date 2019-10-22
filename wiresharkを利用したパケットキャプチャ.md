@@ -4,7 +4,7 @@
 [http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717](http://whitelily6u6.hateblo.jp/entry/2018/10/14/171717)  
 上記参考
 
-[https://knowledge.sakura.ad.jp/6286/](https://knowledge.sakura.ad.jp/6286/)  
+[Wiresharkを使った通信監視（前編）――基本的な使い方とパケット解析](https://knowledge.sakura.ad.jp/6286/)  
 wiresharkの基本的な利用方法については上記参考に
 
 ## Kali Linux
