@@ -1,6 +1,6 @@
 ## Exploit手順
 
-対象ポート：22
+対象ポート：21
 vsftpd 2.3.4   Backdoor Command Execution
 
 ```msfconsole```
