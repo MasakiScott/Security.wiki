@@ -26,6 +26,10 @@
 <script>alert("XSS1")</script>
 ```
 
+### 4.Five-Star Feedback
+8.Login Adminを実行後、/administrationにアクセス  
+カスタマーフィードバックの削除が実行できるので星5のものを削除し達成
+
 ### 5.Confidential Document
 会社概要ページにアクセスすると  
 [しくだらないことにご興味がおありでしたら、弊サイトの退屈な利用規約をご確認ください]  
