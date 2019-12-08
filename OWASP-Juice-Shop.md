@@ -20,6 +20,12 @@
 パスワード：[なんでもよい]  
 とすることでSQLエラーが発生し、SQLITEを使用していること、テーブル名、カラム名が確認できる
 
+### 3.XSS Tier 1
+検索ボックスに下記を入力することでXSSが実行できてしまう
+```
+<script>alert("XSS1")</script>
+```
+
 ### 6.Admin Section
 デベロッパーツールを開き、/dist/juice-shop.min.jsの中身を確認すると、
 ```
