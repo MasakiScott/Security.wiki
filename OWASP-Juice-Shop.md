@@ -26,6 +26,12 @@
 <script>alert("XSS1")</script>
 ```
 
+### 5.Confidential Document
+会社概要ページにアクセスすると  
+[しくだらないことにご興味がおありでしたら、弊サイトの退屈な利用規約をご確認ください]  
+上記リンクのパスが/ftp/***となっていることがわかる  
+上記パスにあるファイルにアクセスすることで達成
+
 ### 6.Admin Section
 デベロッパーツールを開き、/dist/juice-shop.min.jsの中身を確認すると、
 ```
@@ -37,3 +43,9 @@ e.when("/administration", {
 ```
 views/Administration.htmlというパスがあることがわかる
 アクセスすることで達成
+
+### 7.Zero Stars
+お問い合わせページにアクセスし、コメントに文字列を記入、  
+デベロッパーツールを開き、[提出]のhtmlを確認するとdisabeldが確認できる  
+disabledを削除し[提出]を押下すると星0でのフィードバックが送信できる
+
