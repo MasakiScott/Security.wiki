@@ -227,4 +227,24 @@ SELECT * FROM Products WHERE ((name LIKE '%christmas%'))--
 というSQLを組み立てることができる  
 %25 -> %(URLエンコード)  
 
-表示された商品を買い物かごに追加し、チェックアウトするｋとで達成
+表示された商品を買い物かごに追加し、チェックアウトすることで達成
+
+### 14.Reset Jim's Password
+
+
+### 15.Login Jim
+9.Password Strengthで使用したアイパス確認方法と同様に取得可能
+
+### 16.Login Bender
+8.Login Adminで使用したSQLインジェクションを流用する  
+9.Password Strengthでメールアドレスはわかっているため、  
+```
+bender@juice-sh.op'--
+```
+上記をメールアドレスにセットし、  
+```
+SELECT * FROM USERS WHERE email='bender@juice-sh.op'
+```
+となるようにしてあげればログイン成功
+
+### 17.XSS Tier 2
