@@ -427,9 +427,28 @@ sequelize 1.7
 ```
 
 ### 25.Easter Egg Tier 1
-
+22.Forgotten Developer Backupと同様の手順を使用する
+/ftpにアクセスし、eastere.ggをダウンロードする
+```
+/ftp/eastere.gg%2500.md
+```
 
 ### 26.Eye Candy
+/score-boardの説明欄の[HOT]のcssを確認すると、  
+```
+/css/geo-bootstrap/img/hot.gif
+```
+を読み込んでいることがわかる  
 
+デベロッパーツール->コンソールで下記を叩くと
+```
+document.getElementById("theme")
+```
+現在のテーマは下記となっていることがわかる
+```
+bower_components/bootswa…slate/bootstrap.min.css
+```
+
+geo-bootstrapをネットで検索すると、Githubのプロジェクトが見つかり、css
 
 ### 27.Upload Size
