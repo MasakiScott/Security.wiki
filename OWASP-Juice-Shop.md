@@ -19,6 +19,9 @@
 メールアドレス：'  
 パスワード：[任意の文字列]  
 とすることでSQLエラーが発生し、SQLITEを使用していること、テーブル名、カラム名が確認できる
+```
+{"error":{"message":"SQLITE_ERROR: unrecognized token: \"4124bc0a9335c27f086f24ba207a4912\"","stack":"Error: SQLITE_ERROR: unrecognized token: \"4124bc0a9335c27f086f24ba207a4912\"","errno":1,"code":"SQLITE_ERROR","sql":"SELECT * FROM Users WHERE email = ''' AND password = '4124bc0a9335c27f086f24ba207a4912'"}}
+```
 
 ### 3.XSS Tier 1
 検索ボックスに下記を入力することでXSSが実行できてしまう
