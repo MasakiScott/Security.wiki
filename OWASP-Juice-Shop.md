@@ -415,7 +415,16 @@ curl -X PUT "https://[juice shop path]/api/Products/9" -H "Content-Type: applica
 上記で達成
 
 ### 24.Vulnerable Library
+使用されているライブラリで、脆弱性のあるライブラリとバージョンを通知する
+22.Forgotten Developer Backupでダウンロードしたpackage.json.bakを確認すると、  
+使用しているライブラリが記載されている  
 
+[https://snyk.io/vuln](https://snyk.io/vuln)でライブラリを検索すると  
+そのうちのsequelizeに脆弱性があることがわかる  
+お問い合わせページより下記を送信することで達成
+```
+sequelize 1.7
+```
 
 ### 25.Easter Egg Tier 1
 
