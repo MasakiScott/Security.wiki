@@ -449,6 +449,15 @@ document.getElementById("theme")
 bower_components/bootswa…slate/bootstrap.min.css
 ```
 
-geo-bootstrapをネットで検索すると、Githubのプロジェクトが見つかり、css
+geo-bootstrapをネットで検索すると、Githubのプロジェクトが見つかり、cssは下記のパスとなっていることがわかる
+```
+geo-bootstrap/swatch/bootstrap.css
+```
+コンソールより下記を叩き、テーマを変更する
+```
+document.getElementById("theme").setAttribute("href", "css/geo-bootstrap/swatch/bootstrap.css")
+```
+
+達成
 
 ### 27.Upload Size
