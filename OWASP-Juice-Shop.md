@@ -380,7 +380,21 @@ invalid')) UNION SELECT 1,id,email,password,5,6,7,8 FROM USERS--
 上記のUserIdを存在するUserIdに変更して送信すると達成
 
 ### 21.Payback Time
+商品を買い物かごに追加してみると、その際のAPIは/api/BasketItems/だということがわかる
+Burp Suiteを利用し、その際の送信内容を編集してみる
+```
+{"ProductId":5,"BasketId":"1","quantity":1}
+```
 
+上記のようにインターセプトしたパラメータを下記のように編集
+```
+{"ProductId":25,"BasketId":"1","quantity":-999}
+```
+
+買い物かごページに遷移してチェックアウトすることで達成
 
 ### 22.Forgotten Developer Backup
+/ftpにアクセス  
+package.json.bakが確認できるが、11.Forgotten Sales Backupで使用した方法は利用できないよう
 
+[NULLバイト攻撃](https://garop.net/c2/security-null-byte/)を利用してみる
