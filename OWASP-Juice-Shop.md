@@ -251,3 +251,31 @@ SELECT * FROM USERS WHERE email='bender@juice-sh.op'
 となるようにしてあげればログイン成功
 
 ### 17.XSS Tier 2
+クライアントサイドの脆弱性を利用し、XSSを実行せよとのこと  
+Burp Suite起動し、準備をしておく  
+ログインページ->会員登録へ遷移し、適当なメールアドレス、パスワード、セキュリティクスチョンをセットし、Burp Suiteでインターセプトしておき、会員登録  
+Burp Suite側で下記のようにリクエストが確認できる  
+```
+{
+	"email": "test3@test.com",
+	"password": "test123",
+	"passwordRepeat": "test123",
+	"securityQuestion": {
+		"id": 10,
+		"question": "Company you first work for as an adult?",
+		"createdAt": "2019-12-10T14:26:42.000Z",
+		"updatedAt": "2019-12-10T14:26:42.000Z"
+	},
+	"securityAnswer": "test"
+}
+
+```
+"email": "test3@test.com"
+```
+を下記のように変更し、送信
+```
+"email": "<script>alert(\"XSS2\")</script>"
+```
+適当なユーザでログインし、/administrationにアクセスするとXSS2のアラートが確認できる  
+達成
+```
