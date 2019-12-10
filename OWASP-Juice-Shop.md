@@ -398,3 +398,11 @@ Burp Suiteを利用し、その際の送信内容を編集してみる
 package.json.bakが確認できるが、11.Forgotten Sales Backupで使用した方法は利用できないよう
 
 [NULLバイト攻撃](https://garop.net/c2/security-null-byte/)を利用してみる
+
+```
+/ftp/package.json.bak%2500.md
+```
+
+.mdとすることで拡張子を偽装するが、実際は％00で終了していると判定を受けるので、package.json.bakがダウンロードできる  
+達成
+
