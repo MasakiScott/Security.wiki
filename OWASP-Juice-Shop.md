@@ -482,3 +482,8 @@ Burp Suiteでインターセプトし、メッセージの記入とrandom.pdfを
 ```
 Content-Disposition: form-data; name="file"; filename="random.pdf"
 ```
+
+### 29.Login Bjoern
+保留
+
+### 30.Reset Bender's Password
