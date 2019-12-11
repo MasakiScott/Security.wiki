@@ -236,7 +236,18 @@ SELECT * FROM Products WHERE ((name LIKE '%christmas%'))--
 
 
 ### 15.Login Jim
-9.Password Strengthで使用したアイパス確認方法と同様に取得可能
+パスワードリマインダーを利用してパスワードを変更する  
+
+秘密の質問は
+```
+Your eldest siblings middle name?
+```
+というもの
+
+Jimとはスタートレックシリーズのジェイムズ・Ｔ・カークのことのよう 
+
+[Wiki](https://memory-alpha.fandom.com/ja/wiki/%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%A0%E3%82%BA%E3%83%BB%EF%BC%B4%E3%83%BB%E3%82%AB%E3%83%BC%E3%82%AF)を見てみると、ジョージ・サミュエル・カークという兄弟がいるよう   
+George Samuel KirkのSamuelを秘密の質問の回答としていれると達成
 
 ### 16.Login Bender
 8.Login Adminで使用したSQLインジェクションを流用する  
@@ -533,7 +544,23 @@ Content-Length -> ボディの文字数となるように（上記の場合、46
 達成
 
 ### 33.Retrieve Blueprint
-
+商品の設計図をダウンロードせよという課題  
+商品の中で関連がありそうなのものは
+```
+OWASP Juice Shop Logo (3D-printed)
+```
+3Dプリントとあるので設計図となるものがあるはず  
+商品の画像をダウンロードして詳細を確認すると
+```
+機器の製造元：OpenSCAD
+機器の機種：https://imgur.com/a/GeHQP
+```
+とある  
+OpenSCADとは何か調べると、3Dモデル作成のための言語ということがわかり、.stlという拡張子となるよう  
+ここから先は総当りでいくしかないため、下記をダウンロードすれば達成
+```
+http://localhost:3000/public/images/products/JuiceShop.stl
+```
 
 ### 34.Typosquatting Tier 1
 
