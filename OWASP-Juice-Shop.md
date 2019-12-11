@@ -21,7 +21,7 @@ https://incognitjoe.github.io/hacking-the-juice-shop.html
 ログインページにおいて  
 メールアドレス：'  
 パスワード：[任意の文字列]  
-とすることでSQLエラーが発生し、SQLITEを使用していること、テーブル名、カラム名が確認できる
+とすることでSQLエラーが発生し、SQLiteを使用していること、テーブル名、カラム名が確認できる
 ```
 {
 	"error": {
