@@ -575,6 +575,24 @@ dependenciesを一つ一つ検索していくと、
 {"status":"success","data":{"comment":"","rating":1,"id":9,"updatedAt":"2019-12-11T18:40:03.000Z","createdAt":"2019-12-11T18:40:03.000Z"}}
 ```
 ```<script>```が丸ごと消されていることがわかる
+package.json.bakのdependenciesより関係していそうなライブラリを探すと、  
+```"sanitize-html": "1.4.2"```が関係していそうと推測できる  
+2019/12/11時点では最新バージョンが1.20.1となっているため、インストールされているバージョンは古い  
+changelogを確認すると、1.4.3では次のようにある  
+```
+1.4.3: invokes itself recursively until the markup stops changing to guard against this issue. Bump to htmlparser2 version 3.7.x.
+```
+1.4.2以前ではhtmlタグが再帰的にサニタイズされない問題があったことがわかる  
+上記の脆弱性を利用し、
+```
+<</b>script>alert("XSS4")<</b>/script>
+```
+デコイとなるタグを用意してあげると、
+```
+<script>alert("XSS4")</script>
+```
+上記XSSとして実行される  
+達成
 
 ### 36.Redirects
 
