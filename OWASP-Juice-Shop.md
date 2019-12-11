@@ -595,23 +595,41 @@ changelogを確認すると、1.4.3では次のようにある
 達成
 
 ### 36.Redirects
-各ページの右上、```Fork me on GitHub```のバナーのリンクを見てみると下記のようになっている  
+各ページの右上、```Fork me on GitHub```バナーのリンクを見てみると下記のようになっている  
 ```
 <a href="/redirect?to=https://github.com/bkimminich/juice-shop" target="_blank" ...</a>
 ```
 上記の```?to=```を任意のURLに変更してみても406エラーが返る  
 しかし下記のように変更してあげると、
 ```
-http://[juice shop path]/redirect?to=https://google.com/?https://github.com/bkimminich/juice-shop
+<a href="/redirect?to=https://google.com/?https://github.com/bkimminich/juice-shop" target="_blank" ...</a>
 ```
 指定したURLに飛ぶことができる  
 達成
 
 ### 37.CSRF
-
+16.Login Benderを利用し、Benderのアカウントにログイン  
+試しに現在のパスワードに適当な文字列を入れ、パスワード変更  
+ネットワークタブで送信内容を確認すると、下記となっている
+```
+https://yarare-app.herokuapp.com/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
+```
+上記からcurrent=を消し、再送信してみると  
+```
+https://yarare-app.herokuapp.com/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
+```
+パスワードが変更され、CSRFが成功  
+達成
 
 ### 38.Easter Egg Tier 2
+25.Easter Egg Tier 1でダウンロードしたファイルの中身を確認すると、
+```
+Oh' wait, this isn't an easter egg at all! It's just a boring text file! The real easter egg can be found here:
 
+L2d1ci9xcmlmL25lci9mYi9zaGFhbC9ndXJsL3V2cS9uYS9ybmZncmUvcnR0L2p2Z3V2YS9ndXIvcm5mZ3JlL3J0dA==
+```
+とある。  
+上記のランダム文字列をBase64デコードし、ROT13変換をかけたパスにアクセスすることで達成
 
 ### 39.Extra Language
 
