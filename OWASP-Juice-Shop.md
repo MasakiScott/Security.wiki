@@ -475,3 +475,10 @@ base64 /dev/urandom | head -c 99900 > random.pdf
 Burp Suiteでインターセプトし、メッセージの記入とrandom.pdfをアップロード  
 100kbを超えるようにpdfの箇所に文字列を追記する（101文字以上）  
 達成
+
+### 28.Upload Type
+27.Upload Sizeで作成したファイルを再度アップロードし、Burp Suiteでインターセプト  
+下記のfilenameの拡張子を.txt等に変更してアップすることにより達成
+```
+Content-Disposition: form-data; name="file"; filename="random.pdf"
+```
