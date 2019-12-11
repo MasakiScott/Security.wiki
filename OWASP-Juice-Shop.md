@@ -460,4 +460,18 @@ document.getElementById("theme").setAttribute("href", "css/geo-bootstrap/swatch/
 
 達成
 
+※テーマを戻す際は下記
+```
+document.getElementById("theme").setAttribute("href", "bower_components/bootswatch/slate/bootstrap.min.css")
+```
+
 ### 27.Upload Size
+ターミナルより下記で99kbのファイルを作成する
+```
+base64 /dev/urandom | head -c 99900 > random.pdf
+```
+
+ログイン状態で苦情受付ページに遷移  
+Burp Suiteでインターセプトし、メッセージの記入とrandom.pdfをアップロード  
+100kbを超えるようにpdfの箇所に文字列を追記する（101文字以上）  
+達成
