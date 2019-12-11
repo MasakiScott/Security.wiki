@@ -488,9 +488,60 @@ Content-Disposition: form-data; name="file"; filename="random.pdf"
 
 ### 30.Reset Bender's Password
 パスワードリマインダーを利用してパスワードを変更する  
+
+秘密の質問は
+```
+Company you first work for as an adult?
+```
+というもの
+
 Benderでググると  
 ```
 Bender Bending Rodriguez
 ```
 という、Futuramaというアニメのキャラクターがヒットする  
-Wikipedia(https://en.wikipedia.org/wiki/Bender_(Futurama))を見てみると、
+[Wikipedia](https://en.wikipedia.org/wiki/Bender_(Futurama))を見てみると、  
+```
+Before meeting Fry and Leela and joining Planet Express (where he currently works as the assistant manager of sales),[7] Bender had a job at the metalworking factory, bending steel girders for the construction of suicide booths.
+```
+という説明がある  
+Suicide Booth Futurama等でググると[こちら](https://futurama.fandom.com/wiki/Suicide_booth)のページがヒットし、  
+その中でStop'n'Dropというキーワードが確認できるので、秘密の質問の回答としていれると達成
+
+### 31.NoSQL Injection Tier 1
+商品一覧を確認するとレビューアイコンがあり、レビューを行うことができる  
+ネットワークタブよりパスを確認し、下記の送信先を
+```
+https://[juice shop path]/rest/product/1/reviews
+```
+を下記のようにsleepコマンドを送ると達成
+```
+https://[juice shop path]/rest/product/sleep(2000)/reviews
+```
+
+### 32.NoSQL Injection Tier 2
+
+
+### 33.Retrieve Blueprint
+
+
+### 34.Typosquatting Tier 1
+
+
+### 35.XSS Tier 4
+
+
+### 36.Redirects
+
+
+### 37.CSRF
+
+
+### 38.Easter Egg Tier 2
+
+
+### 39.Extra Language
+
+
+### 40.Login CISO
+
