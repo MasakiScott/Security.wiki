@@ -487,3 +487,10 @@ Content-Disposition: form-data; name="file"; filename="random.pdf"
 保留
 
 ### 30.Reset Bender's Password
+パスワードリマインダーを利用してパスワードを変更する  
+Benderでググると  
+```
+Bender Bending Rodriguez
+```
+という、Futuramaというアニメのキャラクターがヒットする  
+Wikipedia(https://en.wikipedia.org/wiki/Bender_(Futurama))を見てみると、
