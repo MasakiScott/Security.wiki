@@ -559,7 +559,7 @@ OWASP Juice Shop Logo (3D-printed)
 OpenSCADとは何か調べると、3Dモデル作成のための言語ということがわかり、.stlという拡張子となるよう  
 ここから先は総当りでいくしかないため、下記をダウンロードすれば達成
 ```
-http://localhost:3000/public/images/products/JuiceShop.stl
+http://[juice shop path]/public/images/products/JuiceShop.stl
 ```
 
 ### 34.Typosquatting Tier 1
@@ -612,11 +612,11 @@ changelogを確認すると、1.4.3では次のようにある
 試しに現在のパスワードに適当な文字列を入れ、パスワード変更  
 ネットワークタブで送信内容を確認すると、下記となっている
 ```
-https://yarare-app.herokuapp.com/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
+https://[juice shop path]/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
 ```
 上記からcurrent=を消し、再送信してみると  
 ```
-https://yarare-app.herokuapp.com/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
+https://[juice shop path]/rest/user/change-password?current=aaa&new=slurmCl4ssic&repeat=slurmCl4ssic
 ```
 パスワードが変更され、CSRFが成功  
 達成
@@ -632,7 +632,35 @@ L2d1ci9xcmlmL25lci9mYi9zaGFhbC9ndXJsL3V2cS9uYS9ybmZncmUvcnR0L2p2Z3V2YS9ndXIvcm5m
 上記のランダム文字列をBase64デコードし、ROT13変換をかけたパスにアクセスすることで達成
 
 ### 39.Extra Language
+ネットワークタブで読み込みファイルを確認すると、  
+```en.json ja.json```等の言語ファイルが```/i18n/```に設置されていることがわかる  
 
+下記のファイル作成し、
+```
+#!/usr/bin/python
+
+from itertools import product
+from string import ascii_lowercase
+
+length = input("Enter length of words to be generated: ")
+print "Generating wordlist with length", length
+
+f = open('wordlist.txt', 'w')
+
+for count, i in enumerate(product(ascii_lowercase, repeat=length)):
+    f.write(''.join(i) + '\n')
+print "words generated: %d" % count
+
+f.close()
+```
+一覧を取得する
+```
+dirb "https://[juice shop path]/i18n/" wordlist.txt -X .json
+```
+一覧よりサイト上で確認できない言語にアクセスし、達成
+```
+https://[juice shop path]/i18n/tlh.json
+```
 
 ### 40.Login CISO
 
