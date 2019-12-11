@@ -570,7 +570,11 @@ dependenciesを一つ一つ検索していくと、
 お問い合わせよりepilogue-jsを送信すると達成
 
 ### 35.XSS Tier 4
-
+お問い合わせページよりXSSを試し、ネットワークタブで応答を確認してみると、  
+```
+{"status":"success","data":{"comment":"","rating":1,"id":9,"updatedAt":"2019-12-11T18:40:03.000Z","createdAt":"2019-12-11T18:40:03.000Z"}}
+```
+```<script>```が丸ごと消されていることがわかる
 
 ### 36.Redirects
 
