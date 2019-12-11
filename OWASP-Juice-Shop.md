@@ -595,7 +595,17 @@ changelogを確認すると、1.4.3では次のようにある
 達成
 
 ### 36.Redirects
-
+各ページの右上、```Fork me on GitHub```のバナーのリンクを見てみると下記のようになっている  
+```
+<a href="/redirect?to=https://github.com/bkimminich/juice-shop" target="_blank" ...</a>
+```
+上記の```?to=```を任意のURLに変更してみても406エラーが返る  
+しかし下記のように変更してあげると、
+```
+http://[juice shop path]/redirect?to=https://google.com/?https://github.com/bkimminich/juice-shop
+```
+指定したURLに飛ぶことができる  
+達成
 
 ### 37.CSRF
 
