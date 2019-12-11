@@ -563,7 +563,11 @@ http://localhost:3000/public/images/products/JuiceShop.stl
 ```
 
 ### 34.Typosquatting Tier 1
-
+22.Forgotten Developer Backupでダウンロードしたpackage.json.bakを確認し、  
+タイポスクワッティング（URLハイジャック）がないか確認する  
+dependenciesを一つ一つ検索していくと、
+[eplilogue-js](https://www.npmjs.com/package/epilogue-js)ではなくepilogueが正しいものだとわかる  
+お問い合わせよりepilogue-jsを送信すると達成
 
 ### 35.XSS Tier 4
 
