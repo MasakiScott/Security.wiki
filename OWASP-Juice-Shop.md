@@ -724,14 +724,26 @@ APR13-10
 ```
 
 月・日付・割引率となっていることがわかる  
-```DEC19-99```をエンコードし、```l}6D$iw0lK```
+```DEC19-99```をエンコードし、```l}6D$iw0lK```  
 （日付チェックが入っている？　DEC16-99等だとだめだった）
+[Twitter](https://twitter.com/owasp_juiceshop)がヒントになる
 
 上記クーポンを利用しチェックアウト  
 達成
 
 ### 45.Imaginary Challenge
-
+Juice Shopのクッキーをみるとcontinue-codeがある（課題達成後）  
+22.Forgotten Developer Backupで取得したpackage.json.bakのなかに  
+```hashids```があり、このライブラリが発行に使われている  
+[http://hashids.org/](http://hashids.org/)に行くとデモページがあり、  
+任意の数字をハッシュすることができる  
+```new Hashids```する際の文字列の長さを```8```から```60```にし、  
+```hashids.encode```の対象数値を```99```にする  
+得られたハッシュ```69OxrZ8aJEgxONZyWoz1Dw4BvXmRGkKgGe9M7k2rK63YpqQLPjnlb5V5LvDj```を送信する  
+```
+http://[juice shop path]/rest/continue-code/apply/69OxrZ8aJEgxONZyWoz1Dw4BvXmRGkM6Ae9M7k2rK63YpqQLPjnlb5V5LvDj
+```
+上記に```PUT```で送信し、達成
 
 ### 46.Login Support Team
 
