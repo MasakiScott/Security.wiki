@@ -512,7 +512,7 @@ Content-Disposition: form-data; name="file"; filename="random.pdf"
 ```
 
 ### 29.Login Bjoern
-保留
+Google Loginがないため達成不可
 
 ### 30.Reset Bender's Password
 パスワードリマインダーを利用してパスワードを変更する  
@@ -690,3 +690,53 @@ https://[juice shop path]/i18n/tlh.json
 この状態でGoogleアカウントでログイン実行するとログイン成功　達成  
 ※Googleアカウントログインが表示されていない場合、要求ボディに
 ```"oauth":"true"```を追加し、Content-Lengthも修正し、ログイン実行で達成できる
+
+### 41.Reset Bjoern's Password
+```bjoern.kimminich@googlemail.com```のパスワードを再設定することが課題  
+秘密の質問は下記となっている  
+```
+Your ZIP/postal code when you were a teenager?
+```
+Bjoern OWASPで検索すると、Bjoern Kimminichという人名だとわかる  
+Bjoern Kimminichで再度検索するとFacebookアカウントが存在する  
+出身と学校がユーテルゼンとわかる  
+ユーテルゼン　郵便番号で検索すると```25436```だとわかるため、  
+郵便番号を秘密の質問の回答として投げてみるが失敗  
+[Wikipedia](https://ja.wikipedia.org/wiki/%E3%83%89%E3%82%A4%E3%83%84%E3%81%AE%E9%83%B5%E4%BE%BF%E7%95%AA%E5%8F%B7%E4%B8%80%E8%A6%A7)をみると1993年に郵便番号の構成が変わったことがわかる  
+[こちら](https://www.alte-postleitzahlen.de/uetersen)をみると```West-2082```とある  
+秘密の質問の回答として```West-2082```を投げ、達成
+
+### 42.Find JWT Secret
+
+
+### 43.Typosquatting Tier 2
+
+
+### 44.Forged Coupon
+22.Forgotten Developer Backupで取得したpackage.json.bakで、  
+z85という暗号化のライブラリだということがわかる  
+[こちら](https://cryptii.com/pipes/z85-encoder)でデコードしてみると、  
+```
+JAN13-10
+FEB13-10
+MAR13-10
+APR13-10
+```
+
+月・日付・割引率となっていることがわかる  
+```DEC19-99```をエンコードし、```l}6D$iw0lK```
+（日付チェックが入っている？　DEC16-99等だとだめだった）
+
+上記クーポンを利用しチェックアウト  
+達成
+
+### 45.Imaginary Challenge
+
+
+### 46.Login Support Team
+
+
+### 47.Premium Paywall
+
+
+以上
