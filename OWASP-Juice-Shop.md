@@ -707,10 +707,10 @@ Bjoern Kimminichで再度検索するとFacebookアカウントが存在する
 秘密の質問の回答として```West-2082```を投げ、達成
 
 ### 42.Find JWT Secret
-
+保留
 
 ### 43.Typosquatting Tier 2
-
+保留
 
 ### 44.Forged Coupon
 22.Forgotten Developer Backupで取得したpackage.json.bakで、  
@@ -746,9 +746,11 @@ http://[juice shop path]/rest/continue-code/apply/69OxrZ8aJEgxONZyWoz1Dw4BvXmRGk
 上記に```PUT```で送信し、達成
 
 ### 46.Login Support Team
-
+[KeePass 2.x](https://keepass.info/)をインストールする必要があり、  
+Windowsを使う必要がある  
+保留
 
 ### 47.Premium Paywall
-
+保留
 
 以上
