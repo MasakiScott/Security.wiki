@@ -1,7 +1,9 @@
 ## エクスプロイト手順まとめ
 
 参考サイト  
-https://incognitjoe.github.io/hacking-the-juice-shop.html
+https://incognitjoe.github.io/hacking-the-juice-shop.html  
+https://github.com/apox64/OWASP-Juice-Shop-Write-Up/blob/master/juice-shop-writeup.md
+https://bkimminich.gitbooks.io/pwning-owasp-juice-shop/content/appendix/solutions.html
 
 ### 1.Score Board
 ページソースを表示すると下記がコメントアウトされていることがわかる
